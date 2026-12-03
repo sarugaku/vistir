@@ -17,6 +17,7 @@ from typing import Iterable, List, Optional, Union
 from .cmdparse import Script
 
 _fs_encode_errors = "surrogatepass"
+_fs_decode_errors = "surrogateescape"
 
 
 __all__ = [
